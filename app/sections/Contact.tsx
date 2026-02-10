@@ -131,7 +131,7 @@ export function Contact() {
             </button>
 
             {status === "ok" && (
-              <span className="text-teal-300">Sent ✅ (check Telegram)</span>
+              <span className="text-teal-300">Sent ✅</span>
             )}
             {status === "error" && (
               <span className="text-red-300">Error: {errorMsg}</span>
